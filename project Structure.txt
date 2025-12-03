@@ -1,0 +1,22 @@
+StudentManagementSystem/
+├─ src/
+│  └─ main/
+│     └─ java/
+│        └─ com/sms/
+│           ├─ model/Student.java
+│           ├─ dao/StudentDAO.java
+│           └─ util/DBUtil.java
+│           └─ servlet/
+│              ├─ AddStudentServlet.java
+│              ├─ ListStudentsServlet.java
+│              ├─ EditStudentServlet.java
+│              ├─ UpdateStudentServlet.java
+│              └─ DeleteStudentServlet.java
+├─ WebContent/
+│  ├─ index.html
+│  ├─ addStudent.html
+│  ├─ css/style.css
+│  ├─ js/app.js
+│  └─ WEB-INF/
+│     └─ web.xml   (optional, not required if using annotations)
+└─ README.md

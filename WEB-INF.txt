@@ -1,0 +1,1 @@
+javac -cp /path/to/servlet-api.jar:/path/to/sqlite-jdbc.jar -d WEB-INF/classes src/main/java/com/sms/**/*.java
